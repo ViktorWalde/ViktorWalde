@@ -1,140 +1,107 @@
 
 <p align="center">
-  <img
-    src="./assets/wallpaperPyshicsAmbient.png"
-    alt="Vitor Hugo da Silva — Robotics and Software Engineering"
-    width="100%"
-  />
-</p>
-
-<h1 align="center">Vitor Hugo da Silva</h1>
-
-<p align="center">
-  <strong>Robotics & Software Developer</strong>
-</p>
-
-<p align="center">
-  <strong>C# / .NET · ROS 2 · C++ · Python · Linux · R&D&I</strong>
-</p>
-
-<p align="center">
-  Building software that connects industrial systems, robotics and the physical world.
-</p>
-
-<p align="center">
+  <img src="./assets/wallpaperPyshicsAmbient.png" alt="Robotics, edge computing and industrial software engineering" width="100%" />
+</p><h1 align="center">Vitor Hugo da Silva</h1><p align="center">
+  <strong>Software Developer | Robotics, Industrial IoT &amp; Edge Computing</strong>
+</p><p align="center">
+  C++ · ROS 2 · Linux · Python · Go · C#/.NET
+</p><p align="center">
+  Building reliable software that connects machines, distributed systems and the physical world.
+</p><p align="center">
   <a href="https://github.com/ViktorWalde">
-    <img src="https://img.shields.io/badge/GitHub-ViktorWalde-181717?style=flat-square&logo=github" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-ViktorWalde-181717?style=flat-square&amp;logo=github" alt="GitHub" />
   </a>
   <a href="https://www.linkedin.com/in/vitor-hugo-da-silva-54359b312/">
-    <img src="https://img.shields.io/badge/LinkedIn-Vitor%20Hugo%20da%20Silva-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Vitor%20Hugo%20da%20Silva-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://viktorwalde.github.io/KineinSite/">
-    <img src="https://img.shields.io/badge/Project-Kinein%20Vectis-34495E?style=flat-square" alt="Kinein Vectis website" />
-  </a>
-</p>
+</p>About Me
+I'm a software developer based in Paraná, Brazil, pursuing an undergraduate degree in Systems Analysis and Development at PUCPR.
 
----
+I am an R&D&I scholarship fellow at a SENAI Institute of Technology, gaining practical experience in robotics, industrial automation and software integration with physical systems. I also have professional experience developing industrial production-management software using C# and .NET, including desktop applications and integration with devices and production data.
 
-## About Me
+My current career direction is Robotics Software Engineering and Edge Computing, with an emphasis on Linux-based systems, robotics middleware, industrial telemetry and reliable distributed software.
 
-I'm a software developer from Paraná, Brazil, and an undergraduate student in **Systems Analysis and Development at PUCPR**.
+I'm particularly interested in engineering software that operates predictably under resource constraints, intermittent connectivity and real-world operating conditions.
+Technical Focus
+Domain	Current focus
+Robotics Software	ROS 2, C++, Python, robotic communication, simulation, sensor integration and validation
+Edge Computing & IIoT	Linux-based services, device gateways, MQTT, industrial telemetry, offline operation and data integrity
+Systems Engineering	Modern C++, resource management, concurrency, networking, performance and reliability
+Industrial Software & Middleware	C#/.NET, Go, APIs, asynchronous communication, production data and OT/IT integration
+Selected Projects
+DauerCollect
+Industrial telemetry and reliable edge data collection.
 
-My work brings together two areas that I want to keep developing in parallel:
+A C++ project focused on acquiring industrial data and preserving it when network connectivity is unreliable.
+- Stack: C++23, Linux, SocketCAN, J1939, MQTT and CMake.
+- Engineering focus: offline buffering, persistent storage, data integrity, recovery from process failures and reproducible testing.
+- Domain: industrial IoT, edge computing and telemetry.
+SynkaCore
+Industrial middleware and distributed data integration.
 
-- **Robotics and R&D&I:** I am an R&D&I scholarship fellow at a **SENAI Institute of Technology**, developing practical knowledge in robotics, ROS 2, automation and integration with physical systems.
-- **C# and software engineering:** I have professional experience developing **industrial production-management software in C#**, including desktop interfaces and integration with devices and production data.
+A Go project exploring the integration of industrial data and services, with an emphasis on communication between edge devices and higher-level software.
+- Engineering focus: middleware, messaging, data contracts and distributed systems.
+SynkaLens
+Industrial data processing and analytics.
 
-I am particularly interested in engineering problems that require both reliable software and an understanding of the equipment, processes and people it serves.
+A Python project focused on industrial time-series data and the analytical layer of connected systems.
+- Engineering focus: data processing, storage and analysis of industrial telemetry.
+Kinein Vectis
+Independent engineering tooling project for systems and embedded development.
 
-## What I Focus On
+A Linux-first, open-source IDE project focused on integrating compilers, build systems, language servers, debuggers and development toolchains.
+- Current development: rewrite in Kotlin with Compose Multiplatform.
+- Previous implementation: Rust and Qt/QML.
+- Engineering focus: toolchain orchestration, environment diagnostics, process management and developer experience.
+The earlier public releases belong to the previous implementation. The Kotlin rewrite is a separate development phase.
 
-### Robotics & Industrial Automation
+Repository · Releases · Project website
+Engineering Perspective
+My interests span the software layers between physical equipment and distributed applications:
+          Robots · PLCs · Sensors
+                     │
+                     ▼
+        Robotics & Device Integration
+           ROS 2 · C++ · Python
+                     │
+                     ▼
+          Edge Computing & IIoT
+         Linux · Telemetry · MQTT
+                     │
+                     ▼
+       Middleware & Distributed Services
+              Go · APIs · Messaging
+                     │
+                     ▼
+       Industrial Applications & Analytics
+              .NET · Python · Data
+This diagram illustrates my technical interests, not an existing integrated product.
 
-My current robotics work and studies include:
+My engineering priorities include explicit contracts, clear ownership, maintainable architectures, reproducible builds, automated testing, observability and graceful recovery from failures.
+Technical Toolkit
+Area	Languages, tools and technologies
+Robotics	ROS 2, rclcpp, rclpy, TF2, URDF/Xacro, RViz2
+Systems Programming	C, C++, Linux, CMake, GDB
+Edge & Industrial Integration	MQTT, SocketCAN, J1939, industrial telemetry
+Application & Backend Development	C#/.NET, Go, Python, SQL, APIs
+Engineering Tooling	Kotlin, Compose Multiplatform, Rust, Qt/QML
+Development Practices	Git, GitHub Actions, Docker, automated testing and debugging
+Currently Deepening
+- Modern C++: RAII, ownership, value semantics, concurrency and performance.
+- ROS 2: DDS, QoS, executors, coordinate transformations and robotic system integration.
+- Robotics simulation, automated validation and fault injection.
+- Edge software: resource constraints, offline operation, messaging and resilience.
+- Distributed industrial systems: API contracts, observability and reliable device communication.
+- Technical English for engineering documentation and international collaboration.
+Let's Connect
+I'm interested in software development opportunities and technical collaboration in Robotics, Edge Computing, Industrial IoT, Embedded Linux, Middleware and applied R&D&I.
 
-- Industrial robot programming, manipulation sequences and gripper integration.
-- **ROS 2** applications with C++ (`rclcpp`) and Python (`rclpy`).
-- Nodes, topics, services, actions and distributed robotic communication.
-- Coordinate frames, TF2, URDF/Xacro and visualization with RViz2.
-- Sensor integration, actuators and the software/hardware interface.
-- Prototyping, testing and validation in an R&D&I environment.
+I'm particularly interested in remote opportunities, as well as hybrid and on-site roles where feasible.
 
-### C# / .NET & Industrial Software
-
-My software engineering focus includes:
-
-- **C# and .NET** for desktop applications and application logic.
-- Production-management workflows and industrial software interfaces.
-- Integrating software with devices and manufacturing data.
-- Designing maintainable services, data models and APIs.
-- Connecting **shop-floor systems (OT/TA)** with business and information systems (IT/TI).
-
-I'm also exploring the architecture of **MES, OEE monitoring, PLC data acquisition and industrial telemetry** as a direction for future software products.
-
-## Engineering Perspective
-
-I enjoy working across the layers between physical processes and software applications:
-
-```text
-      Robots · PLCs · Sensors
-                 │
-                 ▼
-     Robotics / Device Integration
-        ROS 2 · C++ · Python
-                 │
-                 ▼
-        Industrial Software
-             C# / .NET
-                 │
-                 ▼
-    Production Management · Monitoring
-            Data · Insights
-```
-
-These layers can be independent systems; the diagram represents the kind of end-to-end integration problems I want to solve.
-
----
-
-## Featured Open-Source Project
-
-### [Kinein Vectis](https://github.com/ViktorWalde/KineinVectis)
-
-**A Linux-first, open-source IDE for C, C++, Rust and Python development.**
-
-Kinein Vectis is my independent software engineering project. It focuses on making development environments easier to understand and control by integrating existing compilers, build tools, language servers, debuggers and embedded toolchains.
-
-- **Architecture:** Qt/QML frontend with a Rust core.
-- **Ecosystems:** C/C++, Rust, Python, Linux and embedded development.
-- **Engineering focus:** tooling integration, explicit configuration, build/debug workflows and developer experience.
-
-**Latest public beta verified:** `v0.3.5` (October 2026).
-
-[Repository](https://github.com/ViktorWalde/KineinVectis) · [Download public beta](https://github.com/ViktorWalde/KineinVectis/releases/tag/v0.3.5) · [Website & documentation](https://viktorwalde.github.io/KineinSite/) · [Community](https://discord.gg/cWRkUGUmQU)
-
-> The IDE's current focus is systems and embedded development. Robotics tooling is an area of interest, not a claim of full ROS 2 integration in the released version.
-
----
-
-## Technical Toolkit
-
-| Area | Languages, tools & technologies |
-| --- | --- |
-| **Software Engineering** | C#, .NET, desktop applications, APIs, SQL, Git |
-| **Robotics** | ROS 2, C++, Python, `rclcpp`, `rclpy`, RViz2, TF2, URDF |
-| **Systems & Embedded** | C, C++, Rust, Linux, CMake, Cargo, GDB |
-| **Industrial Integration** | Device communication, IoT/IIoT, MQTT, industrial telemetry |
-| **Development Tools** | GitHub, Docker, Qt/QML, testing and debugging |
-
-## Currently Learning & Exploring
-
-- More advanced **ROS 2** development, robot modeling and coordinate transformations.
-- Industrial and mobile robotics, control and sensor integration.
-- **C#/.NET architectures** for scalable industrial and production software.
-- PLC communication, production indicators and **OEE/MES** concepts.
-- Embedded Linux and systems programming when they support robotics or automation problems.
-
-## Let's Connect
-
+GitHub · LinkedIn
+<p align="center">
+  <strong>Robotics · Edge Computing · Industrial IoT · Systems Engineering</strong>
+</p><p align="center">Paraná, Brazil</p>
 I'm interested in collaborating on **robotics, industrial automation, C#/.NET software and applied R&D&I**.
 
 [GitHub](https://github.com/ViktorWalde) · [LinkedIn](https://www.linkedin.com/in/vitor-hugo-da-silva-54359b312/)
